@@ -1,0 +1,273 @@
+body{
+    margin: 0;
+    background-color: #f8eef8;
+    font-family: "Times New Roman", Times, serif;
+    color: #1d1324;
+    font-size: 18px;
+}
+
+.container{
+    width: 85%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 0;
+}
+
+.page-header,
+.box,
+.table-box{
+    border-radius: 18px;
+    transition: 0.4s ease;
+}
+
+.box,
+.table-box{
+    background-color: white;
+    border: 1px solid #f0c8e8;
+    box-shadow: 0 6px 18px rgba(155, 93, 229, 0.12);
+}
+
+.page-header{
+    background-color: #9b5de5;
+    color: white;
+    padding: 35px;
+    text-align: center;
+    margin-bottom: 25px;
+    box-shadow: 0 6px 18px rgba(155, 93, 229, 0.25);
+}
+
+.page-header:hover,
+.box:hover,
+.table-box:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(155, 93, 229, 0.22);
+}
+
+.page-header h2{
+    margin-bottom: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    font-size: 42px;
+}
+
+.page-header p{
+    margin: 0;
+    color: white;
+    font-size: 22px;
+}
+
+.box{
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.form-group{
+    margin-bottom: 18px;
+}
+
+.form-group label{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    text-transform: capitalize;
+    color: #471474;
+    font-size: 20px;
+}
+
+.form-group input,
+.form-group select{
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 12px;
+    padding: 13px;
+    border: 1px solid #e7c6ff;
+    outline: none;
+    font-family: inherit;
+    font-size: 18px;
+    transition: 0.35s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus{
+    box-shadow: 0 0 0 3px rgba(255, 175, 204, 0.35);
+    border-color: #ff8fab;
+}
+
+button{
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    transition: 0.35s ease;
+}
+
+button:hover{
+    transform: translateY(-2px);
+}
+
+.main-btn{
+    background-color: #c77dff;
+    color: black;
+    padding: 12px 26px;
+    border-radius: 12px;
+    font-size: 19px;
+}
+
+.main-btn:hover{
+    background-color: #9d4edd;
+    color: white;
+}
+
+.table-box{
+    padding: 22px;
+}
+
+.table-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.count{
+    margin: 0;
+    font-weight: 700;
+    color: #7b2cbf;
+    font-size: 20px;
+}
+
+.filter-buttons{
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.filter-btn{
+    color: white;
+    padding: 9px 18px;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+.allBtn{
+    background-color: #7b2cbf;
+}
+
+.allBtn:hover{
+    background-color: #5a189a;
+}
+
+.foundBtn{
+    background-color: #ff8fab;
+}
+
+.foundBtn:hover{
+    background-color: #fb6f92;
+}
+
+.returnedBtn{
+    background-color: #c77dff;
+}
+
+.returnedBtn:hover{
+    background-color: #9d4edd;
+}
+
+.table-responsive{
+    overflow-x: auto;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    font-size: 18px;
+}
+
+thead{
+    background-color: #9b5de5;
+    color: white;
+}
+
+th,
+td{
+    padding: 15px;
+    border-bottom: 1px solid #f0c8e8;
+}
+
+thead th{
+    text-transform: capitalize;
+    font-weight: 600;
+    font-size: 19px;
+}
+
+tbody td{
+    transition: 0.35s ease;
+}
+
+tbody tr:hover td{
+    background-color: #fff0f6;
+}
+
+.status-found{
+    color: #ff4d6d;
+    font-weight: bold;
+}
+
+.status-returned{
+    color: #7b2cbf;
+    font-weight: bold;
+}
+
+.action-btn{
+    padding: 9px 14px;
+    border-radius: 9px;
+    margin: 3px;
+    font-size: 16px;
+}
+
+.return-action{
+    background-color: #ffc2d1;
+    color: #5b2142;
+}
+
+.return-action:hover{
+    background-color: #ff8fab;
+    color: white;
+}
+
+.delete-action{
+    background-color: #ff4d6d;
+    color: white;
+}
+
+.delete-action:hover{
+    background-color: #c9184a;
+}
+
+@media(max-width: 768px){
+    .container{
+        width: 92%;
+    }
+
+    .page-header{
+        padding: 24px;
+    }
+
+    .page-header h2{
+        font-size: 32px;
+    }
+
+    .page-header p{
+        font-size: 19px;
+    }
+
+    .box{
+        padding: 18px;
+    }
+
+    .table-box{
+        padding: 15px;
+    }
+}
